@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+motor
+apscheduler
+python-dotenv
+pytz
+pandas
+numpy
+statsmodels
+scikit-learn
+matplotlib
+seaborn

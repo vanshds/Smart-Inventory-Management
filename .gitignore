@@ -1,0 +1,8 @@
+node_modules/
+.env
+dist/
+dist-ssr/
+*.local
+.npm/
+.yarn/
+docker-compose.override.yml
